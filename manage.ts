@@ -1184,7 +1184,7 @@ export interface BusinessBotRights {
   /** True, if the bot can mark incoming private messages as read */
   can_read_messages?: true;
   /** True, if the bot can delete messages sent by the bot */
-  can_delete_outgoing_messages?: true;
+  can_delete_sent_messages?: true;
   /** True, if the bot can delete all private messages in managed chats */
   can_delete_all_messages?: true;
   /** True, if the bot can edit the first and last name of the business account */
